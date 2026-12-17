@@ -1,2 +1,11 @@
-# luan-peixes-e-pets-34296a
-Criação de peixes em  — site oficial
+# Luan Peixes e Pets
+
+Site gerado com dados publicos do Google Maps. Layout: Comércio local.
+
+## Estrutura
+
+- `index.html` — pagina do site
+- `vercel.json` — config de URLs limpas (sem `.html`)
+- `assets/` — fotos publicas do Google Maps usadas no site
+
+Qualquer commit na branch `main` dispara um novo deploy na Vercel.
